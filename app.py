@@ -772,6 +772,27 @@ def stream_iex(ws, key, secret):
             next_refresh = time.monotonic() + 60
 
 
+def websocket_client():
+    # Existing Render services can have an empty dashboard build command.
+    try:
+        from websockets.sync.client import connect
+    except ModuleNotFoundError as error:
+        if error.name != 'websockets':
+            raise
+        import subprocess
+        import sys
+        import tempfile
+        target = tempfile.mkdtemp(prefix='radar-websockets-')
+        subprocess.run(
+            [sys.executable, '-m', 'pip', 'install', '--disable-pip-version-check',
+             '--only-binary=:all:', '--no-deps', '--target', target, 'websockets==16.0'],
+            check=True, timeout=90,
+        )
+        sys.path.insert(0, target)
+        from websockets.sync.client import connect
+    return connect
+
+
 def alpaca_stream_loop():
     key = os.getenv('ALPACA_API_KEY', '').strip()
     secret = os.getenv('ALPACA_SECRET_KEY', '').strip()
@@ -782,7 +803,7 @@ def alpaca_stream_loop():
     while True:
         started = time.monotonic()
         try:
-            from websockets.sync.client import connect
+            connect = websocket_client()
             with connect('wss://stream.data.alpaca.markets/v2/iex', open_timeout=15,
                          ping_interval=20, ping_timeout=20, close_timeout=5,
                          max_size=16 * 1024 * 1024, compression=None) as ws:
