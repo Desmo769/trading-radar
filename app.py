@@ -12,7 +12,7 @@ UNIVERSE=['AAPL','MSFT','NVDA','AMZN','META','GOOGL','AVGO','TSLA','AMD','NFLX',
 DISCOVERY_SYMBOLS=['ADP', 'ABT', 'ACN', 'AEP', 'AFL', 'AIG', 'ALL', 'AME', 'AMP', 'AMT', 'ANET', 'AON', 'APD', 'APO', 'APP', 'APTV', 'ARE', 'ARM', 'ASML', 'ATO', 'AVB', 'AXP', 'AZN', 'BABA', 'BAX', 'BBY', 'BDX', 'BEN', 'BIIB', 'BLK', 'BMY', 'BNTX', 'BR', 'BRK.B', 'BSX', 'C', 'CAG', 'CARR', 'CB', 'CBOE', 'CDNS', 'CEG', 'CF', 'CHD', 'CHRW', 'CHTR', 'CI', 'CL', 'CLX', 'CMCSA', 'CME', 'CMI', 'CNC', 'COF', 'COP', 'COR', 'CPB', 'CPRT', 'CRH', 'CSCO', 'CSX', 'CTAS', 'CTSH', 'CTVA', 'CVS', 'CVX', 'D', 'DAL', 'DD', 'DELL', 'DG', 'DGX', 'DHI', 'DHR', 'DIS', 'DLR', 'DLTR', 'DOCU', 'DOV', 'DOW', 'DPZ', 'DRI', 'DTE', 'DUK', 'DVN', 'DXCM', 'EA', 'EBAY', 'ECL', 'ED', 'EFX', 'EL', 'EMR', 'ENPH', 'EOG', 'EQIX', 'EQR', 'EQT', 'ERIE', 'ES', 'ESS', 'ETN', 'EW', 'EXC', 'EXPD', 'EXPE', 'F', 'FANG', 'FAST', 'FCX', 'FDX', 'FE', 'FICO', 'FIS', 'FISV', 'FITB', 'FMC', 'FOXA', 'FSLR', 'FTNT', 'GD', 'GDDY', 'GILD', 'GIS', 'GL', 'GPN', 'GRMN', 'GWW', 'HAL', 'HAS', 'HBAN', 'HCA', 'HES', 'HIG', 'HLT', 'HOLX', 'HON', 'HPQ', 'HRL', 'HSY', 'HUM', 'HWM', 'IBM', 'ICE', 'IDXX', 'IEX', 'ILMN', 'INCY', 'IP', 'IPG', 'IQV', 'IR', 'IRM', 'ISRG', 'IT', 'ITW', 'IVZ', 'J', 'JAZZ', 'JBHT', 'JCI', 'JKHY', 'K', 'KDP', 'KEY', 'KEYS', 'KHC', 'KIM', 'KKR', 'KMB', 'KMI', 'KMX', 'KR', 'KVUE', 'LEN', 'LH', 'LKQ', 'LMT', 'LNT', 'LRCX', 'LVS', 'LW', 'LYB', 'LYV', 'MAR', 'MAS', 'MCHP', 'MCK', 'MCO', 'MDB', 'MDT', 'MET', 'MGM', 'MKC', 'MKTX', 'MLM', 'MMC', 'MMM', 'MO', 'MOS', 'MPC', 'MPWR', 'MRNA', 'MSI', 'MTB', 'MTCH', 'MTD', 'NDAQ', 'NDSN', 'NEM', 'NET', 'NOC', 'NRG', 'NSC', 'NTAP', 'NTRS', 'NUE', 'NVR', 'NWSA', 'O', 'ODFL', 'OKE', 'OMC', 'ON', 'ORLY', 'OTIS', 'OXY', 'PAYC', 'PAYX', 'PCAR', 'PCG', 'PEG', 'PFE', 'PFG', 'PH', 'PHM', 'PKG', 'PNC', 'PNR', 'PPG', 'PPL', 'PRU', 'PSA', 'PTC', 'PWR', 'PYPL', 'Q', 'RCL', 'REG', 'REGN', 'RF', 'RHI', 'RMD', 'ROK', 'ROL', 'ROP', 'ROST', 'RSG', 'RTO', 'RVTY', 'SBAC', 'SCHW', 'SHW', 'SJM', 'SLB', 'SMCI', 'SNA', 'SNPS', 'SO', 'SPG', 'SPGI', 'SRE', 'STE', 'STLD', 'STT', 'STX', 'STZ', 'SWK', 'SWKS', 'SYF', 'SYK', 'SYY', 'T', 'TAP', 'TDG', 'TDY', 'TECH', 'TEL', 'TER', 'TFC', 'TGT', 'TJX', 'TMO', 'TMUS', 'TPR', 'TRGP', 'TRMB', 'TROW', 'TRV', 'TSCO', 'TSN', 'TT', 'TTC', 'TTD', 'TYL', 'UAL', 'UDR', 'UHS', 'ULTA', 'UNP', 'UPS', 'URI', 'USB', 'VICI', 'VLO', 'VMC', 'VRSK', 'VRSN', 'VRTX', 'VTR', 'VTRS', 'VZ', 'WAB', 'WAT', 'WBA', 'WBD', 'WDC', 'WELL', 'WFC', 'WM', 'WMB', 'WMT', 'WRB', 'WST', 'WTW', 'WY', 'WYNN', 'XEL', 'XYL', 'YUM', 'ZBH', 'ZBRA', 'ZS']
 DISCOVERY_UNIVERSE=list(dict.fromkeys(UNIVERSE+DISCOVERY_SYMBOLS))
 KNOWN_NAMES={'AAPL': 'Apple Inc.', 'MSFT': 'Microsoft Corporation', 'NVDA': 'NVIDIA Corporation', 'AMZN': 'Amazon.com Inc.', 'META': 'Meta Platforms Inc.', 'GOOGL': 'Alphabet Inc.', 'AVGO': 'Broadcom Inc.', 'TSLA': 'Tesla Inc.', 'AMD': 'Advanced Micro Devices Inc.', 'NFLX': 'Netflix Inc.', 'ORCL': 'Oracle Corporation', 'CRM': 'Salesforce Inc.', 'ADBE': 'Adobe Inc.', 'INTC': 'Intel Corporation', 'QCOM': 'Qualcomm Inc.', 'TXN': 'Texas Instruments Inc.', 'MU': 'Micron Technology Inc.', 'AMAT': 'Applied Materials Inc.', 'LRCX': 'Lam Research Corporation', 'KLAC': 'KLA Corporation', 'PANW': 'Palo Alto Networks Inc.', 'CRWD': 'CrowdStrike Holdings Inc.', 'NOW': 'ServiceNow Inc.', 'PLTR': 'Palantir Technologies Inc.', 'UBER': 'Uber Technologies Inc.', 'ABNB': 'Airbnb Inc.', 'BKNG': 'Booking Holdings Inc.', 'JPM': 'JPMorgan Chase & Co.', 'BAC': 'Bank of America Corporation', 'GS': 'Goldman Sachs Group Inc.', 'MS': 'Morgan Stanley', 'V': 'Visa Inc.', 'MA': 'Mastercard Incorporated', 'AXP': 'American Express Company', 'WMT': 'Walmart Inc.', 'COST': 'Costco Wholesale Corporation', 'HD': 'Home Depot Inc.', 'LOW': "Lowe's Companies Inc.", 'NKE': 'Nike Inc.', 'MCD': "McDonald's Corporation", 'SBUX': 'Starbucks Corporation', 'KO': 'Coca-Cola Company', 'PEP': 'PepsiCo Inc.', 'PG': 'Procter & Gamble Company', 'JNJ': 'Johnson & Johnson', 'LLY': 'Eli Lilly and Company', 'MRK': 'Merck & Co. Inc.', 'ABBV': 'AbbVie Inc.', 'UNH': 'UnitedHealth Group Incorporated', 'XOM': 'Exxon Mobil Corporation', 'CVX': 'Chevron Corporation', 'CAT': 'Caterpillar Inc.', 'GE': 'GE Aerospace', 'BA': 'Boeing Company', 'RTX': 'RTX Corporation', 'DE': 'Deere & Company', 'NEE': 'NextEra Energy Inc.', 'LIN': 'Linde plc', 'BTC/USD': 'Bitcoin / US-Dollar', 'ETH/USD': 'Ethereum / US-Dollar', 'MNQ1!': 'Micro E-mini Nasdaq-100 Future'}
-DEFAULT={"cash":100.0,"start":100.0,"budget":100.0,"per_trade":20.0,"positions":[],"history":[],"watch":DISCOVERY_UNIVERSE,"key":"","auto":False,"last_auto_check":"Noch nie","next_auto_check":"–","scan_index":0,"scan_results":{},"scanned_total":0,"version":"V8.3.24","weak_trend_checks":{},"rocket_cooldown":{},"mnq_contracts":1,"event_log":[],"favorites":[],"names":KNOWN_NAMES.copy(),"alerts":[]}
+DEFAULT={"cash":100.0,"start":100.0,"budget":100.0,"per_trade":20.0,"positions":[],"history":[],"watch":DISCOVERY_UNIVERSE,"key":"","auto":False,"last_auto_check":"Noch nie","next_auto_check":"–","scan_index":0,"scan_results":{},"scanned_total":0,"version":"V8.3.25","weak_trend_checks":{},"rocket_cooldown":{},"mnq_contracts":1,"event_log":[],"favorites":[],"names":KNOWN_NAMES.copy(),"alerts":[]}
 # Supabase ist die maßgebliche Speicherung, wenn beide Render-Variablen gesetzt sind.
 # Bei Netzwerkfehlern niemals stillschweigend auf einen leeren lokalen Zustand zurückfallen.
 SUPABASE_URL=os.environ.get('SUPABASE_URL','').strip().rstrip('/')
@@ -79,7 +79,7 @@ def load():
     for sym in DISCOVERY_UNIVERSE:
         if sym not in d['watch']: d['watch'].append(sym)
     d.setdefault('names',{}).update({k:v for k,v in KNOWN_NAMES.items() if k not in d.get('names',{})})
-    d['version']='V8.3.24';d['mnq_contracts']=4
+    d['version']='V8.3.25';d['mnq_contracts']=4
     for pos in d.get('positions',[]):
         if pos.get('symbol')=='MNQ1!': pos.setdefault('contracts',4)
         pos.setdefault('peak_price',pos.get('entry',0))
@@ -283,6 +283,17 @@ def market(d):
         key=lambda x: (x['score'], x['mom']), reverse=True,
     )
     symbols = list(dict.fromkeys(['SPY'] + held[:5]))
+    # Rotate through the US large-cap list, leaving room for wider discovery.
+    liquid = [sym for sym in UNIVERSE if sym in universe and sym not in SPOT_CRYPTO]
+    cursor = int(d.get('liquid_index', 0))
+    rotation = {}
+    for offset in range(len(liquid)):
+        if len(symbols) >= 6 or len(rotation) >= 3:
+            break
+        sym = liquid[(cursor + offset) % len(liquid)]
+        if sym not in symbols and sym not in held:
+            symbols.append(sym)
+            rotation[sym] = (cursor + offset + 1) % len(liquid)
     revisit_slots = min(2, 6 - len(symbols))
     for candidate in priority:
         if revisit_slots <= 0:
@@ -324,6 +335,8 @@ def market(d):
             # Preserve the last price for display, but mark it unusable for signals.
             results[symbol] = {**results.get(symbol, {}), 'symbol': symbol,
                                'fetch_error': str(error)[:120], 'failed_at': time.time()}
+        if symbol in rotation:
+            d['liquid_index'] = rotation[symbol]
         attempted.append(symbol)
         if discovering:
             index = (index + 1) % len(universe)
@@ -339,6 +352,8 @@ def market(d):
     symbols = attempted
     d['scan_index'] = index
     d['scan_results'] = results
+    if in_auto_window():
+        record_scan(d, live_view())
     d['scanned_total']=len([x for x in results.values() if 'price' in x])
     for x in results.values():
         if x.get('stage') in ('FRÜHSIGNAL','🚀 AUSBRUCH AUS DEM KELLER') and x.get('seen',0)>time.time()-1800:
@@ -411,7 +426,7 @@ nav.tabs{display:flex;gap:9px;overflow-x:auto;margin:18px 0 14px;padding-bottom:
 .depot-full{overflow-x:visible}.holdings{white-space:normal;table-layout:fixed;font-size:12px}.holdings th,.holdings td{padding:7px 4px;overflow-wrap:anywhere}.holdings button{padding:5px 6px;margin:2px;font-size:11px}.depot-actions{display:flex;flex-wrap:wrap;gap:2px}.depot-actions button{flex:1 1 42%}.signal-hot{font-weight:900;color:#ffdf57;background:#6b3700;border:2px solid #ffa500;padding:6px;border-radius:8px;display:inline-block}.signal-rocket{font-weight:900;color:#b6ffe0;background:#0c5b38;border:2px solid #2effa1;padding:6px;border-radius:8px;display:inline-block}.chart-modal[hidden]{display:none}.chart-modal{position:fixed;inset:0;z-index:100;background:#000b;display:flex;align-items:center;justify-content:center;padding:15px}.chart-window{background:#102238;border:2px solid #456c91;border-radius:16px;padding:18px;width:min(850px,96vw);max-height:90vh;overflow-y:auto}#chanceSortPanel label{display:block;margin:9px 0}@media(max-width:850px){.holdings thead{display:none}.holdings,.holdings tbody,.holdings tr,.holdings td{display:block;width:100%;box-sizing:border-box}.holdings tr{border:1px solid #35516c;border-radius:10px;margin:10px 0;padding:8px}.holdings td{display:flex;justify-content:space-between;align-items:center;gap:8px}.holdings td:before{content:attr(data-label);font-weight:600;color:#9db0c7}.depot-actions{min-width:190px}}
 </style><style>
 .pro-monitor{overflow-x:auto}.pro-table{border-collapse:collapse;width:100%;font-size:13px}.pro-table th,.pro-table td{padding:10px 12px;border-bottom:1px solid #25405b;text-align:left;white-space:nowrap}.pro-table th{color:#9db0c7;font-size:11px;letter-spacing:.05em}.pro-table tbody tr:hover{background:#19314a}.pro-table button{font-size:12px;padding:7px}.pro-toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.pro-toolbar input,.pro-toolbar select{background:#0a1a2d;color:#fff;max-width:200px}.pro-link{background:none;border:0;color:#73baff;padding:2px}.pro-link:hover{text-decoration:underline}.pro-table small{display:block;color:#9db0c7}
-</style></head><body><header><b>📈 Trading Radar V8.3.24</b> <span class="muted">Paper-Trading · kein Echtgeld</span></header><div class="wrap">
+</style></head><body><header><b>📈 Trading Radar V8.3.25</b> <span class="muted">Paper-Trading · kein Echtgeld</span></header><div class="wrap">
 <nav class="tabs" aria-label="Bereiche" style="position:sticky;top:0;z-index:100;background:#081525;padding:8px 0;overflow-x:auto;flex-wrap:nowrap"><button class="tab active" onclick="showTab('depot')">📊 Depot</button><button class="tab" onclick="showTab('scanner')">🔎 Top-Chancen</button><button class="tab" onclick="showTab('rocket')">🚀 Raketen-Radar</button><button class="tab" onclick="showTab('log')">📋 Protokoll</button><button class="tab" onclick="showTab('settings')">⚙️ Einstellungen</button></nav>
 <div class="card controlbar"><span>Automatik: <b id="quickAuto">AUS</b></span><span class="muted">Automatisch nach US-Börsenzeiten</span><span>Prüfung in <strong id="countdown">--:--</strong></span><span id="freshness">Kurse noch nicht geprüft</span><span id="quickScan">Scanner –</span></div>
 <div id="status" class="muted statusline">Bereit.</div>
@@ -419,7 +434,7 @@ nav.tabs{display:flex;gap:9px;overflow-x:auto;margin:18px 0 14px;padding-bottom:
 <p id="scanSummary" class="muted">Lade Scanstatus …</p>
 <p id="scanWarning" class="yellow" role="status" hidden></p>
 <p id="iexSummary" class="muted"></p>
-<ul id="buyBlockers"></ul></div>
+<ul id="buyBlockers"></ul><p id="sessionCounts"></p></div>
 <div class="grid kpis"><div class="card">Depotwert<div id="value" class="big">–</div><span id="pnl"></span></div><div class="card">Freies Kapital<div id="cash" class="big">–</div></div><div class="card">Offene Positionen<div id="count" class="big">–</div></div><div class="card">Gesamtergebnis<div id="totalResult" class="big">–</div></div><div class="card">Automatik<div id="auto" class="big">AUS</div><small id="nextMini">–</small></div></div>
 <div class="card" data-tab="settings"><h3>Einstellungen</h3><div class="row"><input id="key" type="password" placeholder="Twelve Data API-Key"><button onclick="setKey()">API-Key speichern</button><label>Budget € <input id="budget" type="number" value="100" style="width:75px"></label><label>pro Trade € <input id="per" type="number" value="20" style="width:70px"></label><button onclick="settings()">Speichern</button><span class="muted">Zeitplan automatisch aktiv · kein tägliches Einschalten erforderlich</span><button class="danger" onclick="resetAll()">Test zurücksetzen</button></div><p class="muted">Die App handelt nur virtuell. Tipp: Hinterlege TWELVE_DATA_API_KEY später einmal bei Render; dann bleibt der Schlüssel bei Updates erhalten. Trades werden zusätzlich in diesem Browser gesichert und nach einem Deploy automatisch wiederhergestellt.</p><p class="muted">Automatik-Scanner: während der regulären US-Börsensitzung alle 5 Minuten (API-schonend; kein Echtzeitstream). Automatische Orders nur zur regulären US-Börsensitzung (09:30–16:00 Uhr New York, Zeitumstellung berücksichtigt) und mit ausreichend frischen Kursdaten; außerhalb der Börsenzeiten können Kursdaten fehlen. Der Hintergrunddienst läuft auf Render Starter auch ohne geöffneten Browser. Feiertage und außerplanmäßige Börsenschließungen werden nicht als Handelskalender erkannt; automatische Orders erfordern frische Kursdaten.</p><div class="row"><span>Letzte automatische Prüfung: <b id="lastcheck">–</b></span><span>Nächste Prüfung: <b id="nextcheck">–</b></span></div></div>
 <div class="card" data-tab="settings"><h3>Virtuelles Kapital verwalten</h3>
@@ -472,6 +487,11 @@ setInterval(refreshLive,2000);
 function renderDiagnostics(s) {
  const d=s.scan_diagnostics;
  if(!d)return;
+ const counts=d.counts;
+ document.getElementById('sessionCounts').textContent=d.session
+   ? 'US-Sitzung '+d.session+' · Verschiedene Aktien je Kaufblocker: Volumen '+counts.volume+
+     ' · SPY '+counts.spy+' · IEX-Kurs fehlt '+counts.iex+' · Ausbruch unbestätigt '+counts.breakout
+   : 'Tagesübersicht: Noch keine Kaufblocker erfasst';
  const time=d.last_success ? new Date(d.last_success*1000).toLocaleString('de-DE',{timeZone:'Europe/Berlin'}) : 'noch nicht erfasst';
  document.getElementById('quickScan').textContent=d.fresh_count+' Werte mit frischen Scandaten';
  document.getElementById('scanSummary').textContent='Letzter Scan mit Kursantwort: '+time+' · '+d.fresh_count+' Werte mit frischen Scandaten'+
@@ -529,11 +549,13 @@ function render(s){
  backupState(s);
  value.textContent=euro(s.value);let pp=s.value-s.start;pnl.textContent=(pp>=0?'+':'')+euro(pp)+' seit Start';pnl.className=pp>=0?'green':'red';cash.textContent=euro(s.cash);count.textContent=s.position_rows.length;auto.textContent=s.auto?'AN':'AUS';auto.className='big '+(s.auto?'green':'red');budget.value=s.budget;per.value=s.per_trade;document.getElementById('newStart').value=s.start;lastcheck.textContent=s.last_auto_check||'Noch nie';nextcheck.textContent=s.next_auto_check||'–';quickAuto.textContent=s.auto?'AN':'AUS';quickAuto.className=s.auto?'green':'red';renderDiagnostics(s);freshness.textContent=(s.position_rows||[]).some(x=>!x.data_ok)?'⚠️ Einige Kurse veraltet':'✓ Positionskurse aktuell';countdownTick();showTab(activeTab);
  scaninfo.textContent='Analysierte Werte im aktuellen Scan-Speicher: '+(s.scanned_total||0)+' / '+(s.watch?.length||0)+' · API-Key: '+(s.api_key_source||'–');
-  const stocks=(s.market||[]);
+  const stocks=(s.scan_diagnostics?.candidates||[]).map(row=>s.scan_results[row.symbol])
+    .filter(x=>s.auto && x && x.signal==='KAUFEN' && !x.fetch_error &&
+      Date.now()/1000-x.seen<=900 && Date.now()/1000-x.candle_ts<=1800);
   const chanceSort=localStorage.getItem('chanceSort')||'score';
   const rank=x=>x.stage==='🚀 AUSBRUCH AUS DEM KELLER'?3:/FRÜHSIGNAL|SCHNELL BEOBACHTEN/i.test(x.stage||x.signal||'')?2:x.score>=75?1:0;
   stocks.sort((a,b)=>chanceSort==='az'?String(a.symbol).localeCompare(String(b.symbol)):chanceSort==='rocket'?rank(b)-rank(a)||b.score-a.score:chanceSort==='signal'?rank(b)-rank(a)||b.score-a.score:b.score-a.score);
-  radar.innerHTML=stocks.length?stocks.map(x=>x.error?`<div class="trade"><b>${esc(x.symbol)}</b><span class="red">Fehler</span><span>${esc(x.error)}</span></div>`:`<div class="trade"><b title="${esc((s.names||{})[x.symbol]||x.symbol)}" style="cursor:help">${esc(x.symbol)}</b><span>${euro(x.price)}</span><span class="${x.score>=75?'green':x.score>=55?'yellow':'red'}">${x.score}/100</span><span>${esc(x.risk)} · ${Number(x.mom||0).toFixed(2)}% / 75 Min.</span><span><b class="${x.stage==='🚀 AUSBRUCH AUS DEM KELLER'?'signal-rocket':/FRÜHSIGNAL|SCHNELL BEOBACHTEN/i.test(x.stage||x.signal||'')?'signal-hot':''}">${esc(x.stage==='🚀 AUSBRUCH AUS DEM KELLER'?'🚀 AUSBRUCH AUS DEM KELLER':x.signal)}</b><small>${esc(x.stage||'')}</small><div class="row"><button onclick="buy('${esc(x.symbol)}')">Virtuell kaufen</button><button onclick="favorite('${esc(x.symbol)}')">${(s.favorites||[]).includes(x.symbol)?'★':'☆'}</button><button onclick="chart('${esc(x.symbol)}')">Chart</button></div></span></div>`).join(''):'Noch keine Marktdaten.';
+  radar.innerHTML=stocks.length?stocks.map(x=>x.error?`<div class="trade"><b>${esc(x.symbol)}</b><span class="red">Fehler</span><span>${esc(x.error)}</span></div>`:`<div class="trade"><b title="${esc((s.names||{})[x.symbol]||x.symbol)}" style="cursor:help">${esc(x.symbol)}</b><span>${euro(x.price)}</span><span class="${x.score>=75?'green':x.score>=55?'yellow':'red'}">${x.score}/100</span><span>${esc(x.risk)} · ${Number(x.mom||0).toFixed(2)}% / 75 Min.</span><span><b class="${x.stage==='🚀 AUSBRUCH AUS DEM KELLER'?'signal-rocket':/FRÜHSIGNAL|SCHNELL BEOBACHTEN/i.test(x.stage||x.signal||'')?'signal-hot':''}">${esc(x.stage==='🚀 AUSBRUCH AUS DEM KELLER'?'🚀 AUSBRUCH AUS DEM KELLER':x.signal)}</b><small>${esc(x.stage||'')}</small><div class="row"><button onclick="buy('${esc(x.symbol)}')">Virtuell kaufen</button><button onclick="favorite('${esc(x.symbol)}')">${(s.favorites||[]).includes(x.symbol)?'★':'☆'}</button><button onclick="chart('${esc(x.symbol)}')">Chart</button></div></span></div>`).join(''):'Keine aktuellen Kaufsignale';
   favorites.innerHTML=(s.favorites||[]).map(x=>`<span style="display:inline-block;margin:5px"><b title="${esc((s.names||{})[x]||x)}">${esc(x)}</b> <button onclick="favorite('${esc(x)}')">Entfernen</button> <button onclick="chart('${esc(x)}')">Chart</button></span>`).join('')||'Noch keine Favoriten.';
   alerts.innerHTML=(s.alerts||[]).slice(-12).reverse().map(x=>`<div>${esc(x.time)} · <b>${esc(x.symbol)}</b> · ${esc(x.stage)}</div>`).join('')||'Noch keine neuen Frühwarnungen.';
   const closed=(s.history||[]).filter(x=>typeof x.pnl==='number'); const wins=closed.filter(x=>x.pnl>0);const net=closed.reduce((a,x)=>a+x.pnl,0);
@@ -554,8 +576,8 @@ function render(s){
 <td data-label="Aktionen"><div class="depot-actions">${isAllowedDisplay(x.symbol)?`<button onclick="buy('${esc(x.symbol)}')">Kaufen</button>`:''}<button class="danger" onclick="quickSell('${esc(x.symbol)}')">Verkaufen</button><button class="secondary" onclick="chart('${esc(x.symbol)}')">Chart</button><button class="secondary" onclick="toggleManagement('${esc(x.symbol)}')">${x.auto_manage?'🤖 Bot AN':'🔒 Bot AUS'}</button></div>${x.manual_qty>0&&x.auto_manage?'<small>Gemischte Verwaltung</small>':''}</td>
 </tr>`).join(''):'<tr><td colspan="8">Keine offenen virtuellen Positionen.</td></tr>';
  totalResult.textContent=(pp>=0?'+':'')+euro(pp);totalResult.className='big '+(pp>=0?'green':'red');nextMini.textContent=s.next_auto_check||'–';
- const candidates=Object.values(s.scan_results||{}).filter(x=>x&&x.price&&x.score!=null&&isAllowedDisplay(x.symbol)).sort((a,b)=>b.score-a.score).slice(0,5);
- topPreview.innerHTML=candidates.length?candidates.map(x=>`<div class="preview-row"><div><b>${esc(x.symbol)}</b><small>${esc((s.names||{})[x.symbol]||'')}</small></div><span>${euro(x.price)}</span><b class="${x.score>=75?'green':'yellow'}">${x.score}</b><button onclick="buy('${esc(x.symbol)}')">Kaufen</button></div>`).join(''):'Noch keine geprüften Top-Chancen.';
+ const candidates=stocks.slice().sort((a,b)=>b.score-a.score).slice(0,5);
+ topPreview.innerHTML=candidates.length?candidates.map(x=>`<div class="preview-row"><div><b>${esc(x.symbol)}</b><small>${esc((s.names||{})[x.symbol]||'')}</small></div><span>${euro(x.price)}</span><b class="${x.score>=75?'green':'yellow'}">${x.score}</b><button onclick="buy('${esc(x.symbol)}')">Kaufen</button></div>`).join(''):'Keine aktuellen Kaufsignale';
  const recent=(s.history||[]).filter(x=>/KAUF|VERKAUF|TEILVERKAUF/.test(x.text||'')).slice(-5).reverse();
  recentPreview.innerHTML=recent.length?recent.map(x=>`<div class="activity-row"><span>${esc(x.time)} · </span><b class="${/VERKAUF/.test(x.text)?'red':'green'}">${/VERKAUF/.test(x.text)?'Verkauf':'Kauf'}</b> · ${esc(x.text||'')}</div>`).join(''):'Noch keine Trades.';
  marketOverview.textContent='Analysierte Werte: '+(s.scanned_total||0)+' von '+(s.watch?.length||0)+' · Weitere Kurse im Reiter Top-Chancen.';
@@ -671,7 +693,7 @@ setInterval(()=>{if(!document.hidden&&!autoCheckRunning)load()},30000);
 
 # Alpaca IEX live stream: one server-side connection, no secrets in the browser.
 # Standard-library WebSocket client avoids extra Render dependencies.
-import socket, ssl, base64, hashlib, struct
+
 LIVE_QUOTES={}
 LIVE_LOCK=threading.RLock()
 LIVE_STATUS={'connected':False,'message':'Verbinde ...','updated':0}
@@ -706,134 +728,76 @@ def daily_buy_blocked(d):
     realized,limit=daily_risk(d)
     return realized<0 and -realized>=limit
 
-def ws_send(sock, obj):
-    payload=json.dumps(obj,separators=(',',':')).encode()
-    mask=os.urandom(4)
-    n=len(payload)
-    head=bytes([0x81,0x80|n]) if n<126 else (bytes([0x81,0x80|126])+struct.pack('!H',n) if n<65536 else bytes([0x81,0x80|127])+struct.pack('!Q',n))
-    sock.sendall(head+mask+bytes(c^mask[i%4] for i,c in enumerate(payload)))
-
-def ws_read_exact(sock,n):
-    b=bytearray()
-    while len(b)<n:
-        part=sock.recv(n-len(b))
-        if not part: raise ConnectionError('WebSocket geschlossen')
-        b.extend(part)
-    return bytes(b)
-
-def ws_recv(sock):
-    a,b=ws_read_exact(sock,2)
-    opcode=a&15
-    n=b&127
-    if n==126: n=struct.unpack('!H',ws_read_exact(sock,2))[0]
-    if n==127: n=struct.unpack('!Q',ws_read_exact(sock,8))[0]
-    if n>2000000: raise ValueError('WebSocket-Nachricht zu groß')
-    mask=ws_read_exact(sock,4) if b&128 else None
-    data=ws_read_exact(sock,n)
-    if mask: data=bytes(c^mask[i%4] for i,c in enumerate(data))
-    return bool(a & 128), opcode, data
+def stream_iex(ws, key, secret):
+    ws.send(json.dumps({'action': 'auth', 'key': key, 'secret': secret}))
+    requested = set()
+    next_refresh = time.monotonic() + 15
+    while True:
+        try:
+            messages = json.loads(ws.recv(timeout=10))
+        except TimeoutError:
+            messages = []
+        for msg in messages:
+            kind = msg.get('T')
+            if kind == 'error':
+                raise ConnectionError(msg.get('msg', 'IEX-Fehler'))
+            if kind == 'success' and msg.get('msg') == 'authenticated':
+                LIVE_STATUS.update(connected=True, message='Alpaca IEX authentifiziert')
+                next_refresh = 0
+            elif kind == 'subscription':
+                with LIVE_LOCK:
+                    LIVE_SUBSCRIBED[:] = msg.get('trades', [])
+                    for symbol in set(LIVE_QUOTES).difference(LIVE_SUBSCRIBED):
+                        LIVE_QUOTES.pop(symbol)
+            elif kind == 't' and LIVE_STATUS['connected']:
+                symbol, price = msg.get('S'), msg.get('p')
+                if not isinstance(price, (int, float)) or not math.isfinite(price) or price <= 0:
+                    continue
+                try:
+                    seen = datetime.fromisoformat(msg['t'].replace('Z', '+00:00')).timestamp()
+                except (KeyError, AttributeError, ValueError, OverflowError):
+                    continue
+                with LIVE_LOCK:
+                    if symbol in requested and seen > LIVE_QUOTES.get(symbol, {}).get('seen', 0):
+                        LIVE_QUOTES[symbol] = {'price': price, 'seen': seen, 'source': 'Alpaca IEX'}
+                        LIVE_STATUS['updated'] = max(seen, LIVE_STATUS['updated'])
+        if time.monotonic() >= next_refresh:
+            if not LIVE_STATUS['connected']:
+                raise ConnectionError('IEX-Anmeldung ohne Bestätigung')
+            desired = set(alpaca_symbols())
+            for action, symbols in [('unsubscribe', requested - desired), ('subscribe', desired - requested)]:
+                if symbols:
+                    ws.send(json.dumps({'action': action, 'trades': sorted(symbols)}))
+            requested = desired
+            next_refresh = time.monotonic() + 60
 
 
 def alpaca_stream_loop():
-    key=os.environ.get('ALPACA_API_KEY','').strip()
-    secret=os.environ.get('ALPACA_SECRET_KEY','').strip()
+    key = os.getenv('ALPACA_API_KEY', '').strip()
+    secret = os.getenv('ALPACA_SECRET_KEY', '').strip()
     if not key or not secret:
-        LIVE_STATUS.update(connected=False,message='Alpaca-Schlüssel fehlen')
+        LIVE_STATUS.update(connected=False, message='Alpaca-Schlüssel fehlen')
         return
+    delay = 2
     while True:
-        sock=None
+        started = time.monotonic()
         try:
-            raw=socket.create_connection(('stream.data.alpaca.markets',443),timeout=15)
-            sock=ssl.create_default_context().wrap_socket(raw,server_hostname='stream.data.alpaca.markets')
-            token=base64.b64encode(os.urandom(16)).decode()
-            req=('GET /v2/iex HTTP/1.1\r\nHost: stream.data.alpaca.markets\r\n'
-                 'Upgrade: websocket\r\nConnection: Upgrade\r\n'
-                 'Sec-WebSocket-Key: '+token+'\r\nSec-WebSocket-Version: 13\r\n\r\n')
-            sock.sendall(req.encode())
-            hdr=bytearray()
-            while b'\r\n\r\n' not in hdr and len(hdr)<8192:
-                hdr.extend(ws_read_exact(sock, 1))
-            if b' 101 ' not in bytes(hdr).split(b'\r\n',1)[0]:
-                raise ConnectionError('Alpaca WebSocket Handshake fehlgeschlagen')
-            expected=base64.b64encode(hashlib.sha1((token+'258EAFA5-E914-47DA-95CA-C5AB0DC85B11').encode()).digest())
-            if expected.lower() not in bytes(hdr).lower(): raise ConnectionError('WebSocket-Antwort ungültig')
-            sock.settimeout(30)
-            ws_send(sock,{'action':'auth','key':key,'secret':secret})
-            symbols=alpaca_symbols()
-            subscribed=()
+            from websockets.sync.client import connect
+            with connect('wss://stream.data.alpaca.markets/v2/iex', open_timeout=15,
+                         ping_interval=20, ping_timeout=20, close_timeout=5,
+                         max_size=16 * 1024 * 1024, compression=None) as ws:
+                stream_iex(ws, key, secret)
+        except Exception as error:
             with LIVE_LOCK:
+                LIVE_STATUS.update(connected=False, message=str(error)[:160])
                 LIVE_SUBSCRIBED.clear()
                 LIVE_QUOTES.clear()
-                LIVE_STATUS.update(connected=False,message='IEX-Authentifizierung läuft')
-            last_update=time.time()
-            fragments = None
-            while True:
-                try:
-                    final,op,data=ws_recv(sock)
-                except socket.timeout:
-                    raise ConnectionError('IEX-Verbindung ohne neue Nachrichten')
-                if op==8: raise ConnectionError('Alpaca hat Verbindung beendet')
-                if op==9:
-                    mask=os.urandom(4)
-                    sock.sendall(bytes([0x8A,0x80|len(data)])+mask+bytes(c^mask[i%4] for i,c in enumerate(data)))
-                    continue
-                if op in (1, 2):
-                    if fragments is not None:
-                        raise ConnectionError('IEX: neue Nachricht vor Ende der vorherigen')
-                    if not final:
-                        fragments = bytearray(data)
-                        continue
-                elif op == 0:
-                    if fragments is None:
-                        raise ConnectionError('IEX: unerwartetes Nachrichtenfragment')
-                    fragments.extend(data)
-                    if len(fragments) > 2000000:
-                        raise ValueError('WebSocket-Nachricht zu groß')
-                    if not final:
-                        continue
-                    data = bytes(fragments)
-                    fragments = None
-                else:
-                    continue
-                messages=json.loads(data)
-                if not isinstance(messages,list): messages=[messages]
-                for msg in messages:
-                    if msg.get('T')=='error': raise ConnectionError(str(msg.get('msg','Alpaca-Fehler')))
-                    if msg.get('T')=='success' and msg.get('msg')=='authenticated':
-                        LIVE_STATUS.update(connected=True,message='Alpaca IEX authentifiziert')
-                        ws_send(sock,{'action':'subscribe','trades':symbols})
-                        subscribed=tuple(symbols)
-                        with LIVE_LOCK: LIVE_SUBSCRIBED[:]=symbols
-                    if msg.get('T')!='t': continue
-                    sym=msg.get('S')
-                    price=msg.get('p')
-                    if not sym or not isinstance(price,(int,float)) or price<=0: continue
-                    ts=msg.get('t')
-                    try: seen=datetime.fromisoformat(ts.replace('Z','+00:00')).timestamp()
-                    except (AttributeError, ValueError, OverflowError): continue
-                    with LIVE_LOCK: LIVE_QUOTES[sym]={'price':price,'seen':seen,'source':'Alpaca IEX'}
-                    LIVE_STATUS['updated']=time.time()
-                if LIVE_STATUS.get('connected') and time.time()-last_update>60:
-                    new=tuple(alpaca_symbols())
-                    if new!=subscribed:
-                        removed=[x for x in subscribed if x not in new]
-                        added=[x for x in new if x not in subscribed]
-                        if removed: ws_send(sock,{'action':'unsubscribe','trades':removed})
-                        if added: ws_send(sock,{'action':'subscribe','trades':added})
-                        subscribed=new
-                        with LIVE_LOCK: LIVE_SUBSCRIBED[:]=new
-                    last_update=time.time()
-        except Exception as e:
-            with LIVE_LOCK:
-                LIVE_STATUS.update(connected=False,message=str(e)[:160])
-                LIVE_SUBSCRIBED.clear()
-                LIVE_QUOTES.clear()
-            print('Alpaca live:',str(e)[:160],flush=True)
-        finally:
-            if sock:
-                try: sock.close()
-                except Exception: pass
-        time.sleep(5)
+            print('IEX:', str(error)[:160], flush=True)
+        if time.monotonic() - started > 120:
+            delay = 2
+        time.sleep(delay)
+        delay = min(delay * 2, 60)
+
 
 def live_view():
     now=time.time()
@@ -855,6 +819,43 @@ LIVE_LAST_ACTION={}
 LIVE_LAST_TICK={}
 LIVE_BUY_COOLDOWN=3600
 LIVE_EXIT_COOLDOWN=24*3600
+
+def current_session(d):
+    day = berlin_now().astimezone(ZoneInfo('America/New_York')).date().isoformat()
+    summary = d.setdefault('session_blocks', {})
+    if summary.get('date') != day:
+        summary.clear()
+        summary['date'] = day
+    return summary
+
+
+def record_blocker(d, reason, symbol):
+    summary = current_session(d)
+    symbols = summary.setdefault(reason, [])
+    if symbol in symbols:
+        return False
+    symbols.append(symbol)
+    return True
+
+
+def record_scan(d, status):
+    current_session(d)
+    spy = d['scan_results'].get('SPY', {})
+    held = {p['symbol'] for p in d['positions']}
+    signals = []
+    for symbol, x in d['scan_results'].items():
+        if symbol in held or not live_candidate(x) or not product_is_allowed(symbol, d):
+            continue
+        signals.append(f"{symbol} ({x['score']})")
+        if float(x.get('dollar_volume', 0)) < 1000000:
+            record_blocker(d, 'volume', symbol)
+        if not quote_is_fresh(spy) or float(spy.get('mom', 0)) < -0.5:
+            record_blocker(d, 'spy', symbol)
+        if not status['connected'] or symbol not in status['quotes']:
+            record_blocker(d, 'iex', symbol)
+    if signals:
+        log_event(d, 'Kaufsignale beim Scan: ' + ', '.join(signals), 'SIGNAL')
+
 
 def live_paper_step():
     if not in_auto_window() or not LIVE_STATUS.get('connected'): return
@@ -908,7 +909,12 @@ def live_paper_step():
             samples[:]=[(t,p) for t,p in samples if now-t<=90][-90:]
             prior=[p for t,p in samples if now-t>=10]
             breakout=bool(prior) and price>=min(prior)*1.003
-            if not breakout or float(x.get('score',0))<75 or float(x.get('mom',0))<=0: continue
+            if not live_candidate(x):
+                continue
+            if not breakout:
+                if prior and strategy_gate(d, x) and not daily_buy_blocked(d):
+                    changed = record_blocker(d, 'breakout', sym) or changed
+                continue
             if daily_buy_blocked(d) or not strategy_gate(d,x): continue
             invested=sum(float(p['cost']) for p in d['positions'])
             amt=min(risk_amount(d,x),float(d['cash']),max(0,float(d['budget'])-invested))
@@ -1052,7 +1058,11 @@ def scan_diagnostics(d):
         if not blockers:
             blockers.append('Grundfilter erfüllt, Live-Ausbruch wird beim nächsten Trade geprüft')
         rows.append({'symbol': symbol, 'blockers': blockers})
-    return {'fresh_count': len(fresh), 'last_success': last_success,
+    session = d.get('session_blocks', {})
+    if in_auto_window(local) and session.get('date') != local.date().isoformat():
+        session = {'date': local.date().isoformat()}
+    counts = {reason: len(session.get(reason, [])) for reason in ('volume', 'spy', 'iex', 'breakout')}
+    return {'counts': counts, 'session': session.get('date'), 'fresh_count': len(fresh), 'last_success': last_success,
             'attempted': d.get('last_scan_attempted'), 'successful': d.get('last_scan_successful'),
             'warning': warning, 'candidates': rows}
 
