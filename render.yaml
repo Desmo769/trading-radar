@@ -3,6 +3,6 @@ services:
     name: trading-radar
     runtime: python
     plan: free
-    buildCommand: ""
+    buildCommand: python -m pip install -r requirements.txt
     startCommand: python app.py
     healthCheckPath: /
